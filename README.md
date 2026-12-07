@@ -12,6 +12,9 @@ MB5370 – Techniques in Marine Science 1 | 2026
 This project investigates potential spatial exposure of the giant guitarfish (*Glaucostegus typus*) to commercial trawling in northern Australia.
 
 The analysis integrates species distribution data, commercial fishing intensity, bathymetry and biodiversity occurrence records within a reproducible geospatial workflow developed in R.
+![Potential spatial exposure of giant guitarfish to commercial trawling in northern Australia](figures/15_final_spatial_exposure_map.png)
+
+*Spatial assessment of potential giant guitarfish exposure within the 2024 Northern Prawn Fishery footprint.*
 
 ## Research Objectives
 
